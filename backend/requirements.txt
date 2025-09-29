@@ -1,0 +1,57 @@
+# Python 3.11.x Required for optimal LLM performance and compatibility
+# Ensure you're using Python 3.11.x before installing dependencies
+
+click>=8.1.8
+# Keep crewai at version 0.130.0
+# Other package versions are flexible and can be changed
+# Only change crewai version if there are critical dependency conflicts that cannot be resolved by other means. But we are expecting you to use the crewai version 0.130.0.
+crewai==0.130.0 
+crewai-tools==0.47.1
+fastapi==0.110.3
+google-ai-generativelanguage
+google-api-core
+google-api-python-client
+google-auth
+google-auth-httplib2
+google-cloud-aiplatform
+google-cloud-bigquery
+google-cloud-core
+google-cloud-resource-manager
+google-cloud-storage
+google-crc32c
+google-generativeai
+google-resumable-media
+googleapis-common-protos
+Jinja2==3.1.4
+jsonschema==4.22.0
+numpy==1.26.4
+oauthlib==3.2.2
+onnxruntime==1.22.0
+openai>=1.68.2
+opentelemetry-api
+opentelemetry-exporter-otlp-proto-common
+opentelemetry-exporter-otlp-proto-grpc
+opentelemetry-exporter-otlp-proto-http
+opentelemetry-instrumentation
+opentelemetry-instrumentation-asgi
+opentelemetry-instrumentation-fastapi
+opentelemetry-proto
+opentelemetry-sdk
+opentelemetry-semantic-conventions
+opentelemetry-util-http
+pandas==2.2.2
+pillow==10.3.0
+pip==24.0
+protobuf==4.25.3
+pydantic>=2.4.2
+pydantic_core>=2.10.0
+uvicorn==0.29.0
+python-dotenv==1.0.0
+pypdf==4.2.0
+motor==3.4.0
+argon2-cffi==25.1.0
+python-jose[cryptography]==3.3.0
+python-multipart==0.0.6
+slowapi==0.1.9
+redis==5.0.1
+celery==5.3.4
